@@ -1,0 +1,16 @@
+{
+  "asset_properties": {
+    "component_id": "EDGE_TURBINE_ASSET_A1",
+    "base_elastic_modulus_e0": 210e9,
+    "material_yield_limit_pa": 450e6
+  },
+  "stochastic_operational_ranges": {
+    "nominal_load_newtons": 25000.0,
+    "load_coefficient_of_variation": 0.05,
+    "ambient_temperature_kelvin": 450.0
+  },
+  "edge_runtime_metrics": {
+    "stochastic_sample_size": 500,
+    "target_safety_factor": 1.5
+  }
+}
